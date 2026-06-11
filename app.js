@@ -3,73 +3,73 @@
 
 const QUESTION_BANK = [
 
-  {
+ {
     level: 1, id: 1, isBoss: false,
     category: "PROGRAMMING",
-    question: "What does 'OOP' stand for in software development?",
+    question: "Apa kepanjangan dari 'OOP' dalam pengembangan perangkat lunak?",
     options: ["Object-Oriented Programming", "Online Output Protocol", "Object Output Processing", "Optimized Operation Program"],
     answer: 0
   },
   {
     level: 1, id: 2, isBoss: false,
     category: "PROGRAMMING",
-    question: "Which data structure operates on a LIFO (Last In, First Out) principle?",
-    options: ["Queue", "Stack", "Linked List", "Tree"],
+    question: "Struktur data mana yang beroperasi dengan prinsip LIFO (Last In, First Out)?",
+    options: ["Queue (Antrean)", "Stack (Tumpukan)", "Linked List", "Tree (Pohon)"],
     answer: 1
   },
   {
     level: 1, id: 3, isBoss: false,
     category: "PROGRAMMING",
-    question: "What is the time complexity of a binary search algorithm?",
+    question: "Apa kompleksitas waktu (time complexity) dari algoritma binary search?",
     options: ["O(n)", "O(n²)", "O(log n)", "O(1)"],
     answer: 2
   },
   {
     level: 1, id: 4, isBoss: false,
     category: "PROGRAMMING",
-    question: "In Python, which keyword is used to define a function?",
+    question: "Dalam Python, kata kunci mana yang digunakan untuk mendefinisikan sebuah fungsi?",
     options: ["function", "func", "def", "define"],
     answer: 2
   },
   {
     level: 1, id: 5, isBoss: false,
     category: "PROGRAMMING",
-    question: "What does 'API' stand for?",
+    question: "Apa kepanjangan dari 'API'?",
     options: ["Application Programming Interface", "Automated Process Integration", "Applied Protocol Index", "Async Process Instruction"],
     answer: 0
   },
   {
     level: 1, id: 6, isBoss: false,
     category: "PROGRAMMING",
-    question: "Which symbol is used for single-line comments in JavaScript?",
+    question: "Simbol mana yang digunakan untuk komentar satu baris (single-line) di JavaScript?",
     options: ["#", "//", "/* */", "--"],
     answer: 1
   },
   {
     level: 1, id: 7, isBoss: false,
     category: "PROGRAMMING",
-    question: "What is a 'variable' in programming?",
-    options: ["A fixed constant value", "A named storage location in memory", "A type of loop construct", "A mathematical operator"],
+    question: "Apa yang dimaksud dengan 'variabel' dalam pemrograman?",
+    options: ["Sebuah nilai konstanta yang tetap", "Sebuah lokasi penyimpanan di memori yang memiliki nama", "Sebuah tipe struktur perulangan (loop)", "Sebuah operator matematika"],
     answer: 1
   },
   {
     level: 1, id: 8, isBoss: false,
     category: "PROGRAMMING",
-    question: "Which programming paradigm treats functions as first-class citizens?",
-    options: ["Procedural", "Object-Oriented", "Functional", "Declarative"],
+    question: "Paradigma pemrograman mana yang memperlakukan fungsi sebagai 'first-class citizens'?",
+    options: ["Prosedural", "Berorientasi Objek (OOP)", "Fungsional", "Deklaratif"],
     answer: 2
   },
   {
     level: 1, id: 9, isBoss: false,
     category: "PROGRAMMING",
-    question: "What is 'recursion' in programming?",
-    options: ["A loop that runs forever", "A function calling itself", "A class inheriting from another", "Reversing an array"],
+    question: "Apa yang dimaksud dengan 'rekursi' dalam pemrograman?",
+    options: ["Perulangan yang berjalan selamanya", "Sebuah fungsi yang memanggil dirinya sendiri", "Sebuah kelas yang mewarisi sifat dari kelas lain", "Membalikkan urutan sebuah array"],
     answer: 1
   },
   {
     level: 1, id: 10, isBoss: true,
     category: "PROGRAMMING — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ What is the output of `2 ** 10` in Python? (** is the exponentiation operator)",
+    question: "⚠️ BOSS FIGHT ⚠️ Apa hasil dari perkalian eksponen `2 ** 10` di Python? (** adalah operator pangkat)",
     options: ["20", "1024", "512", "2048"],
     answer: 1,
     bossName: "SYNTAX.EXE"
@@ -79,70 +79,70 @@ const QUESTION_BANK = [
   {
     level: 2, id: 11, isBoss: false,
     category: "HARDWARE",
-    question: "What does 'CPU' stand for?",
+    question: "Apa kepanjangan dari 'CPU'?",
     options: ["Central Processing Unit", "Core Power Unit", "Computed Protocol Utility", "Central Power Upload"],
     answer: 0
   },
   {
     level: 2, id: 12, isBoss: false,
     category: "HARDWARE",
-    question: "Which type of memory is volatile and loses its data when power is cut?",
+    question: "Jenis memori mana yang bersifat volatile (sementara) dan datanya hilang saat aliran listrik terputus?",
     options: ["SSD", "HDD", "ROM", "RAM"],
     answer: 3
   },
   {
     level: 2, id: 13, isBoss: false,
     category: "HARDWARE",
-    question: "What is the primary function of the GPU?",
-    options: ["Storing files long-term", "Handling network packets", "Processing graphical data and parallel computation", "Managing power supply"],
+    question: "Apa fungsi utama dari GPU?",
+    options: ["Menyimpan file dalam jangka panjang", "Menangani paket jaringan", "Memproses data grafis dan komputasi paralel", "Mengatur pasokan daya listrik"],
     answer: 2
   },
   {
     level: 2, id: 14, isBoss: false,
     category: "HARDWARE",
-    question: "What does 'BIOS' stand for?",
+    question: "Apa kepanjangan dari 'BIOS'?",
     options: ["Binary Input/Output System", "Basic Input/Output System", "Base Integrated Operating Software", "Built-In Operating Sequence"],
     answer: 1
   },
   {
     level: 2, id: 15, isBoss: false,
     category: "HARDWARE",
-    question: "Which storage technology offers faster read/write speeds: HDD or SSD?",
-    options: ["HDD", "SSD", "They are equal", "Depends on the OS"],
+    question: "Teknologi penyimpanan mana yang menawarkan kecepatan baca/tulis lebih cepat: HDD atau SSD?",
+    options: ["HDD", "SSD", "Keduanya sama saja", "Tergantung pada sistem operasi"],
     answer: 1
   },
   {
     level: 2, id: 16, isBoss: false,
     category: "HARDWARE",
-    question: "What is the purpose of a CPU cache?",
-    options: ["Backup storage for files", "Speed up access to frequently used data", "Connect to the internet", "Cool down the processor"],
+    question: "Apa tujuan utama dari adanya cache CPU?",
+    options: ["Penyimpanan cadangan untuk file", "Mempercepat akses ke data yang sering digunakan", "Menghubungkan komputer ke internet", "Mendinginkan prosesor"],
     answer: 1
   },
   {
     level: 2, id: 17, isBoss: false,
     category: "HARDWARE",
-    question: "What does 'USB' stand for?",
+    question: "Apa kepanjangan dari 'USB'?",
     options: ["Unified Serial Bus", "Universal System Bridge", "Universal Serial Bus", "Unified System Byte"],
     answer: 2
   },
   {
     level: 2, id: 18, isBoss: false,
     category: "HARDWARE",
-    question: "In a computer, what does the motherboard primarily do?",
-    options: ["Generates electricity for all components", "Stores the operating system", "Connects all hardware components together", "Processes all graphics"],
+    question: "Di dalam sebuah komputer, apa peran utama dari motherboard?",
+    options: ["Menghasilkan aliran listrik untuk semua komponen", "Menyimpan sistem operasi", "Menghubungkan semua komponen perangkat keras menjadi satu", "Memproses semua grafis"],
     answer: 2
   },
   {
     level: 2, id: 19, isBoss: false,
     category: "HARDWARE",
-    question: "How many bits are in 1 byte?",
+    question: "Ada berapa bit dalam 1 byte?",
     options: ["4", "16", "8", "32"],
     answer: 2
   },
   {
     level: 2, id: 20, isBoss: true,
     category: "HARDWARE — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ A CPU is described as '4 cores, 8 threads.' Which technology enables a single physical core to handle 2 threads simultaneously?",
+    question: "⚠️ BOSS FIGHT ⚠️ Sebuah CPU spesifikasinya tertulis '4 cores, 8 threads.' Teknologi apa yang memungkinkan satu core fisik menangani 2 thread secara bersamaan?",
     options: ["Overclocking", "Hyper-Threading (SMT)", "Turbo Boost", "Cache Prefetching"],
     answer: 1,
     bossName: "BIOS.ROM"
@@ -152,70 +152,70 @@ const QUESTION_BANK = [
   {
     level: 3, id: 21, isBoss: false,
     category: "NETWORKING",
-    question: "What does 'IP' stand for in IP address?",
+    question: "Apa kepanjangan dari 'IP' pada istilah alamat IP (IP address)?",
     options: ["Internal Protocol", "Internet Protocol", "Interface Point", "Integrated Path"],
     answer: 1
   },
   {
     level: 3, id: 22, isBoss: false,
     category: "NETWORKING",
-    question: "Which protocol is used to send email?",
+    question: "Protokol mana yang digunakan untuk mengirim email?",
     options: ["FTP", "HTTP", "SMTP", "SSH"],
     answer: 2
   },
   {
     level: 3, id: 23, isBoss: false,
     category: "NETWORKING",
-    question: "What does 'DNS' stand for?",
+    question: "Apa kepanjangan dari 'DNS'?",
     options: ["Dynamic Network System", "Domain Name System", "Direct Node Server", "Digital Network Service"],
     answer: 1
   },
   {
     level: 3, id: 24, isBoss: false,
     category: "NETWORKING",
-    question: "Which layer of the OSI model handles end-to-end communication (TCP/UDP)?",
+    question: "Lapisan (layer) mana pada model OSI yang menangani komunikasi end-to-end (TCP/UDP)?",
     options: ["Network Layer", "Session Layer", "Transport Layer", "Application Layer"],
     answer: 2
   },
   {
     level: 3, id: 25, isBoss: false,
     category: "NETWORKING",
-    question: "What is the maximum number of IP addresses in IPv4?",
-    options: ["About 4.3 billion", "About 4.3 million", "Unlimited", "About 65,000"],
+    question: "Berapa jumlah maksimal alamat IP yang tersedia pada protokol IPv4?",
+    options: ["Sekitar 4,3 miliar", "Sekitar 4,3 juta", "Tidak terbatas", "Sekitar 65.000"],
     answer: 0
   },
   {
     level: 3, id: 26, isBoss: false,
     category: "NETWORKING",
-    question: "What does a 'router' do in a network?",
-    options: ["Filters spam emails", "Connects devices locally via cables", "Forwards packets between networks", "Encrypts all data in transit"],
+    question: "Apa fungsi utama dari sebuah 'router' dalam jaringan?",
+    options: ["Menyaring email spam", "Menghubungkan perangkat secara lokal menggunakan kabel", "Meneruskan paket data antar jaringan yang berbeda", "Mengenkripsi semua data yang dikirim"],
     answer: 2
   },
   {
     level: 3, id: 27, isBoss: false,
     category: "NETWORKING",
-    question: "Which port does HTTPS use by default?",
+    question: "Port berapa yang digunakan oleh HTTPS secara default?",
     options: ["80", "21", "25", "443"],
     answer: 3
   },
   {
     level: 3, id: 28, isBoss: false,
     category: "NETWORKING",
-    question: "What is a 'subnet mask' used for?",
-    options: ["Encrypting network traffic", "Dividing an IP address into network and host portions", "Speeding up DNS lookups", "Managing firewall rules"],
+    question: "Digunakan untuk apa 'subnet mask' dalam jaringan?",
+    options: ["Mengenkripsi lalu lintas jaringan", "Membagi alamat IP menjadi bagian jaringan (network) dan bagian host", "Mempercepat proses pencarian DNS", "Mengelola aturan firewall"],
     answer: 1
   },
   {
     level: 3, id: 29, isBoss: false,
     category: "NETWORKING",
-    question: "What does 'VPN' stand for?",
+    question: "Apa kepanjangan dari 'VPN'?",
     options: ["Virtual Private Network", "Very Protected Node", "Virtual Public Network", "Verified Protocol Network"],
     answer: 0
   },
   {
     level: 3, id: 30, isBoss: true,
     category: "NETWORKING — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In TCP/IP, the 'three-way handshake' for establishing a connection uses which sequence of messages?",
+    question: "⚠️ BOSS FIGHT ⚠️ Dalam TCP/IP, urutan pesan apa yang digunakan pada proses 'three-way handshake' untuk membuat koneksi?",
     options: ["ACK → SYN → FIN", "SYN → SYN-ACK → ACK", "REQ → RES → CON", "INIT → CONFIRM → DONE"],
     answer: 1,
     bossName: "PACKET.DAT"
@@ -225,71 +225,71 @@ const QUESTION_BANK = [
   {
     level: 4, id: 31, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What type of malware encrypts files and demands payment to restore them?",
+    question: "Jenis malware apa yang mengunci/mengenkripsi file korban lalu meminta tebusan uang untuk membukanya kembali?",
     options: ["Spyware", "Adware", "Ransomware", "Rootkit"],
     answer: 2
   },
   {
     level: 4, id: 32, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What does 'SQL Injection' attack target?",
-    options: ["Operating system kernel", "Database queries via user input", "Network hardware", "Encryption keys"],
+    question: "Target apa yang diincar dalam serangan 'SQL Injection'?",
+    options: ["Kernel sistem operasi", "Query database melalui input dari pengguna", "Perangkat keras jaringan", "Kunci enkripsi"],
     answer: 1
   },
   {
     level: 4, id: 33, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What is 'phishing'?",
-    options: ["A network speed test", "Stealing credentials via deceptive communications", "Brute-forcing a password", "Scanning open ports"],
+    question: "Apa yang dimaksud dengan kejahatan 'phishing'?",
+    options: ["Uji coba kecepatan jaringan", "Mencuri informasi sensitif (seperti password) melalui komunikasi tipuan", "Menebak password secara paksa (brute-forcing)", "Memindai port jaringan yang terbuka"],
     answer: 1
   },
   {
     level: 4, id: 34, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What does 'HTTPS' provide over HTTP?",
-    options: ["Faster page loads", "Offline access to websites", "Encrypted and authenticated communication", "Automatic compression"],
+    question: "Kelebihan apa yang diberikan oleh 'HTTPS' jika dibandingkan dengan HTTP biasa?",
+    options: ["Kecepatan memuat halaman web yang lebih cepat", "Akses situs web secara offline", "Komunikasi data yang mengenkripsi data dan terautentikasi", "Kompresi file otomatis"],
     answer: 2
   },
   {
     level: 4, id: 35, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What is 'two-factor authentication' (2FA)?",
-    options: ["Using two passwords", "Verifying identity with two separate methods", "Encrypting data twice", "Logging in from two devices"],
+    question: "Apa yang dimaksud dengan 'two-factor authentication' (2FA)?",
+    options: ["Menggunakan dua password yang berbeda", "Memverifikasi identitas pengguna dengan dua metode terpisah", "Mengenkripsi data sebanyak dua kali", "Masuk akun menggunakan dua perangkat sekaligus"],
     answer: 1
   },
   {
     level: 4, id: 36, isBoss: false,
     category: "CYBERSECURITY",
-    question: "A 'zero-day vulnerability' refers to:",
-    options: ["A bug fixed in zero days", "A flaw unknown to the software vendor with no patch available", "A server with zero uptime", "A test environment with no data"],
+    question: "Istilah 'zero-day vulnerability' merujuk pada kondisi:",
+    options: ["Celah keamanan yang berhasil diperbaiki dalam waktu nol hari", "Celah keamanan yang belum diketahui oleh pembuat software dan belum ada perbaikannya", "Server yang memiliki waktu aktif (uptime) nol hari", "Lingkungan pengujian yang tidak berisi data sama sekali"],
     answer: 1
   },
   {
     level: 4, id: 37, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What is a 'firewall' used for?",
-    options: ["Cooling server rooms", "Monitoring and filtering network traffic based on rules", "Encrypting hard drives", "Compressing files for storage"],
+    question: "Untuk apa 'firewall' digunakan?",
+    options: ["Mendinginkan ruang server", "Memantau dan menyaring lalu lintas jaringan berdasarkan aturan tertentu", "Mengenkripsi hard drive komputer", "Kompresi ukuran file untuk penyimpanan"],
     answer: 1
   },
   {
     level: 4, id: 38, isBoss: false,
     category: "CYBERSECURITY",
-    question: "Which hashing algorithm is considered BROKEN and insecure for password storage?",
+    question: "Algoritma hashing mana yang saat ini dianggap RUSAK dan tidak aman lagi untuk menyimpan password?",
     options: ["bcrypt", "Argon2", "SHA-256", "MD5"],
     answer: 3
   },
   {
     level: 4, id: 39, isBoss: false,
     category: "CYBERSECURITY",
-    question: "What is a 'DDoS' attack?",
-    options: ["Deleting files from a server", "Overwhelming a service with traffic from many sources", "Intercepting private messages", "Installing a hidden backdoor"],
+    question: "Apa yang dimaksud dengan serangan 'DDoS'?",
+    options: ["Menghapus file secara paksa dari server", "Membanjiri dan melumpuhkan layanan menggunakan trafik dari banyak sumber sekaligus", "Menyadap pesan pribadi", "Memasang pintu belakang (backdoor) rahasia"],
     answer: 1
   },
   {
     level: 4, id: 40, isBoss: true,
     category: "CYBERSECURITY — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In cryptography, what does an asymmetric encryption system use to encrypt and decrypt data?",
-    options: ["Same key for both operations", "Two physically separate computers", "A public key to encrypt and a private key to decrypt", "A shared password phrase"],
+    question: "⚠️ BOSS FIGHT ⚠️ Dalam kriptografi, apa yang digunakan oleh sistem enkripsi asimetris (asymmetric encryption) untuk mengunci dan membuka data?",
+    options: ["Satu kunci yang sama untuk kedua proses", "Dua komputer yang terpisah secara fisik", "Kunci publik untuk mengenkripsi dan kunci privat untuk mendekripsi", "Sebuah frasa sandi (password) bersama"],
     answer: 2,
     bossName: "ZERO_DAY.EXE"
   },
@@ -298,71 +298,71 @@ const QUESTION_BANK = [
   {
     level: 5, id: 41, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What is 'machine learning' a subset of?",
-    options: ["Quantum Computing", "Artificial Intelligence", "Data Engineering", "Blockchain"],
+    question: "Machine learning merupakan bagian (subset) dari ilmu apa?",
+    options: ["Komputasi Kuantum (Quantum Computing)", "Kecerdasan Buatan (Artificial Intelligence)", "Data Engineering", "Blockchain"],
     answer: 1
   },
   {
     level: 5, id: 42, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What type of neural network is most commonly used for image recognition?",
+    question: "Jenis jaringan saraf (neural network) mana yang paling sering digunakan untuk pengenalan gambar?",
     options: ["RNN (Recurrent Neural Network)", "CNN (Convolutional Neural Network)", "GAN (Generative Adversarial Network)", "Transformer"],
     answer: 1
   },
   {
     level: 5, id: 43, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "In supervised learning, what do you need to train a model?",
-    options: ["Only test data with no labels", "Labeled training data with input-output pairs", "Unlabeled data clusters", "A pre-trained model only"],
+    question: "Dalam supervised learning, apa yang paling Anda butuhkan untuk melatih sebuah model?",
+    options: ["Hanya data uji (test data) tanpa label sama sekali", "Data pelatihan berlabel yang memiliki pasangan input-output", "Kumpulan data acak yang tidak berlabel", "Hanya sebuah model yang sudah terlatih sebelumnya"],
     answer: 1
   },
   {
     level: 5, id: 44, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What is 'overfitting' in a machine learning model?",
-    options: ["The model has too few parameters", "The model performs well on training data but poorly on new data", "The model trains too slowly", "The model ignores all training data"],
+    question: "Apa yang dimaksud dengan kondisi 'overfitting' pada model machine learning?",
+    options: ["Model memiliki parameter yang terlalu sedikit", "Model bekerja sangat baik pada data latihan tetapi buruk pada data baru", "Model membutuhkan waktu latih yang terlalu lambat", "Model mengabaikan semua data latihan"],
     answer: 1
   },
   {
     level: 5, id: 45, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What does 'NLP' stand for in AI?",
+    question: "Apa kepanjangan dari 'NLP' dalam dunia AI?",
     options: ["Neural Learning Protocol", "Network Layer Processing", "Natural Language Processing", "Non-Linear Programming"],
     answer: 2
   },
   {
     level: 5, id: 46, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What is a 'Large Language Model' (LLM)?",
-    options: ["A database of large text files", "A deep learning model trained on vast text data to understand and generate language", "A compiler for a new programming language", "A high-speed network router"],
+    question: "Apa yang dimaksud dengan 'Large Language Model' (LLM)?",
+    options: ["Sebuah database yang menampung file teks berukuran besar", "Model deep learning yang dilatih dengan data teks masif untuk memahami dan menghasilkan bahasa", "Sebuah compiler untuk bahasa pemrograman baru", "Sebuah router jaringan berkecepatan tinggi"],
     answer: 1
   },
   {
     level: 5, id: 47, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "Which algorithm is used in reinforcement learning to find optimal actions?",
+    question: "Algoritma mana yang digunakan dalam reinforcement learning untuk menentukan aksi yang paling optimal?",
     options: ["K-Means Clustering", "Linear Regression", "Q-Learning", "Principal Component Analysis"],
     answer: 2
   },
   {
     level: 5, id: 48, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "What does 'GAN' stand for?",
+    question: "Apa kepanjangan dari 'GAN'?",
     options: ["General Algorithm Node", "Generative Adversarial Network", "Graph Attention Network", "Gradient Accumulation Node"],
     answer: 1
   },
   {
     level: 5, id: 49, isBoss: false,
     category: "ARTIFICIAL INTELLIGENCE",
-    question: "The architecture behind models like GPT and BERT is called:",
+    question: "Arsitektur dasar yang digunakan di balik model-model besar seperti GPT dan BERT disebut:",
     options: ["Recurrent Network", "Convolutional Network", "Transformer", "Autoencoder"],
     answer: 2
   },
   {
     level: 5, id: 50, isBoss: true,
     category: "AI — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In a neural network, what is the role of the 'activation function'?",
-    options: ["It loads the training dataset", "It introduces non-linearity, allowing networks to learn complex patterns", "It shuffles the training data", "It calculates the final prediction only"],
+    question: "⚠️ BOSS FIGHT ⚠️ Di dalam jaringan saraf (neural network), apa peran utama dari 'activation function'?",
+    options: ["Memuat dataset pelatihan ke dalam sistem", "Memasukkan sifat non-linearitas agar jaringan bisa mempelajari pola yang rumit", "Mengacak urutan data pelatihan", "Hanya menghitung hasil prediksi akhir saja"],
     answer: 1,
     bossName: "NEURAL.CORE"
   },
@@ -371,70 +371,70 @@ const QUESTION_BANK = [
   {
     level: 6, id: 51, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What is the 'kernel' of an operating system?",
-    options: ["The user interface", "The core that manages hardware and system processes", "The file manager application", "The network driver"],
+    question: "Apa yang dimaksud dengan 'kernel' pada sistem operasi?",
+    options: ["Antarmuka tampilan pengguna (user interface)", "Bagian inti yang mengelola perangkat keras dan proses sistem", "Aplikasi pengelola file (file manager)", "Driver untuk perangkat jaringan"],
     answer: 1
   },
   {
     level: 6, id: 52, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "Which command in Linux lists files in a directory?",
+    question: "Perintah mana di Linux yang digunakan untuk melihat daftar file di dalam suatu direktori?",
     options: ["dir", "ls", "list", "show"],
     answer: 1
   },
   {
     level: 6, id: 53, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What does a 'process scheduler' do in an OS?",
-    options: ["Defragments the disk", "Decides which process gets CPU time and when", "Manages network connections", "Updates system drivers"],
+    question: "Apa fungsi dari 'process scheduler' pada sistem operasi?",
+    options: ["Melakukan defrag pada penyimpanan disk", "Menentukan proses mana yang mendapatkan jatah waktu CPU dan kapan waktunya", "Mengelola koneksi jaringan", "Memperbarui driver sistem"],
     answer: 1
   },
   {
     level: 6, id: 54, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What is 'virtual memory'?",
-    options: ["Memory inside a virtual machine only", "Using disk space as an extension of RAM", "A type of RAM with no physical chips", "Cloud-based memory storage"],
+    question: "Apa yang dimaksud dengan 'virtual memory'?",
+    options: ["Memori yang hanya ada di dalam mesin virtual (virtual machine)", "Pemanfaatan ruang penyimpanan disk sebagai ekstensi atau tambahan untuk RAM", "Jenis RAM baru tanpa menggunakan chip fisik", "Penyimpanan memori berbasis cloud"],
     answer: 1
   },
   {
     level: 6, id: 55, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "In Linux file permissions, what does 'chmod 777' grant?",
-    options: ["Read only for everyone", "Read/write/execute for owner, group, and others", "Admin-only access", "Executable for root only"],
+    question: "Pada hak akses file di Linux, izin apa yang diberikan oleh perintah 'chmod 777'?",
+    options: ["Hanya izin baca (read-only) untuk semua orang", "Izin baca, tulis, dan eksekusi (read/write/execute) untuk pemilik, grup, dan pengguna lain", "Akses khusus untuk administrator saja", "Izin eksekusi program hanya untuk root"],
     answer: 1
   },
   {
     level: 6, id: 56, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What is a 'deadlock' in operating systems?",
-    options: ["A system that boots too slowly", "A situation where two or more processes wait for each other indefinitely", "A corrupted boot sector", "A full disk drive"],
+    question: "Apa yang dimaksud dengan 'deadlock' dalam sistem operasi?",
+    options: ["Kondisi saat sistem melakukan proses boot terlalu lambat", "Kondisi saat dua proses atau lebih saling menunggu satu sama lain tanpa batas waktu yang jelas", "Sektor boot sistem yang mengalami kerusakan data", "Kondisi saat ruang penyimpanan disk penuh"],
     answer: 1
   },
   {
     level: 6, id: 57, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "Which Windows utility shows running processes and resource usage?",
+    question: "Utilitas bawaan Windows mana yang dapat menampilkan proses yang sedang berjalan serta penggunaan sumber daya sistem?",
     options: ["File Explorer", "Task Manager", "Registry Editor", "Disk Manager"],
     answer: 1
   },
   {
     level: 6, id: 58, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What does 'POSIX' define?",
-    options: ["A graphics rendering standard", "A portable operating system interface standard for Unix-like systems", "A specific Linux distribution", "A network routing protocol"],
+    question: "Apa yang didefinisikan oleh standar 'POSIX'?",
+    options: ["Standar untuk rendering grafis", "Standar antarmuka sistem operasi portabel untuk sistem berbasis Unix-like", "Sebuah distribusi Linux yang spesifik", "Sebuah protokol untuk perutean jaringan"],
     answer: 1
   },
   {
     level: 6, id: 59, isBoss: false,
     category: "OPERATING SYSTEMS",
-    question: "What is the difference between a process and a thread?",
-    options: ["They are identical", "A process is an independent program; a thread is a lightweight execution unit within a process", "A thread runs on a separate CPU", "Processes are faster than threads"],
+    question: "Apa perbedaan mendasar antara 'process' dan 'thread'?",
+    options: ["Keduanya adalah hal yang sama", "Process adalah program independen yang berjalan; thread adalah unit eksekusi ringan di dalam suatu process", "Thread berjalan pada CPU yang terpisah secara fisik", "Process berjalan jauh lebih cepat daripada thread"],
     answer: 1
   },
   {
     level: 6, id: 60, isBoss: true,
     category: "OPERATING SYSTEMS — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In Linux, which command would you use to view the manual/documentation for another command?",
+    question: "⚠️ BOSS FIGHT ⚠️ Di Linux, perintah apa yang Anda gunakan untuk melihat manual atau dokumentasi dari perintah lainnya?",
     options: ["help", "info", "man", "doc"],
     answer: 2,
     bossName: "KERNEL.SYS"
@@ -444,70 +444,70 @@ const QUESTION_BANK = [
   {
     level: 7, id: 61, isBoss: false,
     category: "DATABASES",
-    question: "What does 'SQL' stand for?",
+    question: "Apa kepanjangan dari 'SQL'?",
     options: ["Structured Query Language", "Simple Query Logic", "System Queue Link", "Sequential Query Library"],
     answer: 0
   },
   {
     level: 7, id: 62, isBoss: false,
     category: "DATABASES",
-    question: "Which SQL clause is used to filter rows?",
+    question: "Klausa SQL mana yang digunakan untuk menyaring baris data (filter)?",
     options: ["ORDER BY", "GROUP BY", "WHERE", "HAVING"],
     answer: 2
   },
   {
     level: 7, id: 63, isBoss: false,
     category: "DATABASES",
-    question: "What is a 'primary key' in a relational database?",
-    options: ["The most important table", "A unique identifier for each row in a table", "The first column of a table", "An encrypted field"],
+    question: "Apa yang dimaksud dengan 'primary key' dalam database relasional?",
+    options: ["Tabel yang dianggap paling penting dalam database", "Pengidentifikasi unik (unik) untuk setiap baris data di dalam tabel", "Kolom urutan pertama yang ada di tabel", "Sebuah kolom data yang dienkripsi rahasia"],
     answer: 1
   },
   {
     level: 7, id: 64, isBoss: false,
     category: "DATABASES",
-    question: "Which database type stores data as key-value, document, or graph formats?",
-    options: ["Relational Database", "NoSQL Database", "SQL Database", "Flat-file Database"],
+    question: "Jenis database apa yang menyimpan data dalam format seperti key-value, dokumen, atau grafik?",
+    options: ["Database Relasional", "Database NoSQL", "Database SQL", "Database Flat-file"],
     answer: 1
   },
   {
     level: 7, id: 65, isBoss: false,
     category: "DATABASES",
-    question: "What is database 'normalization'?",
-    options: ["Backing up the database", "Converting data to lowercase", "Organizing data to reduce redundancy and improve integrity", "Encrypting database files"],
+    question: "Apa yang dimaksud dengan 'normalisasi' database?",
+    options: ["Proses mencadangkan (backup) seluruh isi database", "Mengubah seluruh teks data menjadi huruf kecil semua", "Mengorganisasi data untuk mengurangi redundansi (duplikasi) dan meningkatkan integritas data", "Mengenkripsi file-file database agar aman"],
     answer: 2
   },
   {
     level: 7, id: 66, isBoss: false,
     category: "DATABASES",
-    question: "What does an 'INDEX' in a database do?",
-    options: ["Deletes duplicate rows", "Speeds up data retrieval by creating a searchable lookup structure", "Encrypts table columns", "Compresses large tables"],
+    question: "Apa kegunaan utama dari 'INDEX' di dalam database?",
+    options: ["Menghapus baris data yang terduplikasi secara otomatis", "Mempercepat pencarian data dengan membuat struktur pencarian khusus", "Mengenkripsi kolom-kolom yang ada di tabel", "Mengompresi ukuran tabel yang terlalu besar"],
     answer: 1
   },
   {
     level: 7, id: 67, isBoss: false,
     category: "DATABASES",
-    question: "Which of these is a popular NoSQL database?",
+    question: "Mana di antara pilihan berikut yang merupakan database NoSQL populer?",
     options: ["MySQL", "PostgreSQL", "MongoDB", "Oracle DB"],
     answer: 2
   },
   {
     level: 7, id: 68, isBoss: false,
     category: "DATABASES",
-    question: "What does 'ACID' stand for in database transactions?",
+    question: "Apa kepanjangan dari konsep 'ACID' dalam transaksi database?",
     options: ["Access, Control, Integrity, Durability", "Atomicity, Consistency, Isolation, Durability", "Automated, Cascading, Indexed, Data", "Async, Concurrent, Integrated, Dynamic"],
     answer: 1
   },
   {
     level: 7, id: 69, isBoss: false,
     category: "DATABASES",
-    question: "What is a 'JOIN' in SQL?",
-    options: ["Merging two databases into one file", "Combining rows from two or more tables based on a related column", "Adding a new column to a table", "Connecting to a remote database"],
+    question: "Apa fungsi utama dari perintah 'JOIN' di SQL?",
+    options: ["Menggabungkan dua file database yang berbeda menjadi satu file", "Menggabungkan baris data dari dua tabel atau lebih berdasarkan kolom yang saling berelasi", "Menambahkan kolom baru ke dalam sebuah tabel", "Menghubungkan aplikasi ke server database jarak jauh"],
     answer: 1
   },
   {
     level: 7, id: 70, isBoss: true,
     category: "DATABASES — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ Which SQL command is used to retrieve unique values from a column, eliminating duplicate results?",
+    question: "⚠️ BOSS FIGHT ⚠️ Perintah SQL mana yang digunakan untuk mengambil nilai unik dari suatu kolom dan menghilangkan hasil yang duplikat?",
     options: ["UNIQUE", "DISTINCT", "FILTER", "GROUP ONLY"],
     answer: 1,
     bossName: "QUERY.EXE"
@@ -517,71 +517,71 @@ const QUESTION_BANK = [
   {
     level: 8, id: 71, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What does 'HTML' stand for?",
+    question: "Apa kepanjangan dari 'HTML'?",
     options: ["HyperText Markup Language", "High Text Machine Language", "Hybrid Transfer Markup Logic", "HyperText Management Link"],
     answer: 0
   },
   {
     level: 8, id: 72, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "In CSS, what does 'z-index' control?",
-    options: ["Font size of an element", "The stacking order of overlapping elements", "Zoom level of the browser", "The x-axis position of elements"],
+    question: "Dalam properti CSS, apa yang diatur oleh perintah 'z-index'?",
+    options: ["Ukuran font (font size) dari suatu elemen web", "Urutan tumpukan elemen yang posisinya saling tumpang tindih", "Tingkat perbesaran (zoom level) pada browser", "Posisi elemen berdasarkan sumbu X (horizontal)"],
     answer: 1
   },
   {
     level: 8, id: 73, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What is the purpose of JavaScript's 'fetch()' API?",
-    options: ["Load external CSS styles", "Make HTTP requests and handle responses asynchronously", "Render HTML templates", "Fetch files from local storage"],
+    question: "Apa tujuan utama dari penggunaan API 'fetch()' pada JavaScript?",
+    options: ["Memuat file gaya CSS eksternal ke halaman web", "Membuat permintaan HTTP dan menangani respons secara asinkron (asynchronous)", "Melakukan render template kode HTML", "Mengambil file langsung dari penyimpanan lokal komputer"],
     answer: 1
   },
   {
     level: 8, id: 74, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What does 'REST' stand for in RESTful APIs?",
+    question: "Apa kepanjangan dari 'REST' pada istilah RESTful API?",
     options: ["Remote Execution State Transfer", "Representational State Transfer", "Reliable Endpoint Service Technology", "Recursive Entity State Transmission"],
     answer: 1
   },
   {
     level: 8, id: 75, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "Which HTTP method is used to UPDATE an existing resource?",
+    question: "Metode HTTP mana yang paling tepat digunakan untuk memperbarui (UPDATE) data yang sudah ada?",
     options: ["GET", "POST", "DELETE", "PUT"],
     answer: 3
   },
   {
     level: 8, id: 76, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What is the CSS 'Box Model'?",
-    options: ["A 3D rendering technique", "Layout model defining content, padding, border, and margin of elements", "A JavaScript DOM structure", "A grid layout system"],
+    question: "Apa yang dimaksud dengan 'Box Model' di CSS?",
+    options: ["Sebuah teknik pembuatan grafis rendering 3D di web", "Model tata letak yang menentukan area konten, padding, border, dan margin suatu elemen", "Struktur manipulasi DOM pada JavaScript", "Sebuah sistem tata letak grid otomatis"],
     answer: 1
   },
   {
     level: 8, id: 77, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What does 'SPA' stand for in web development?",
+    question: "Apa kepanjangan dari 'SPA' dalam pengembangan web?",
     options: ["Server-Performed Application", "Single Page Application", "Static Page Architecture", "Scalable Public API"],
     answer: 1
   },
   {
     level: 8, id: 78, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "What is 'CORS' in web development?",
-    options: ["A CSS animation library", "Cross-Origin Resource Sharing — a security mechanism for cross-domain requests", "A compression algorithm", "A routing protocol for web apps"],
+    question: "Apa yang dimaksud dengan 'CORS' dalam dunia pengembangan web?",
+    options: ["Sebuah pustaka (library) khusus untuk animasi CSS", "Cross-Origin Resource Sharing — mekanisme keamanan untuk mengatur permintaan data antar domain berbeda", "Sebuah algoritma khusus untuk kompresi data web", "Sebuah protokol perutean untuk aplikasi berbasis web"],
     answer: 1
   },
   {
     level: 8, id: 79, isBoss: false,
     category: "WEB DEVELOPMENT",
-    question: "Which JavaScript framework/library was created by Facebook?",
+    question: "Framework atau pustaka (library) JavaScript mana yang dibuat oleh Facebook?",
     options: ["Vue.js", "Angular", "Svelte", "React"],
     answer: 3
   },
   {
     level: 8, id: 80, isBoss: true,
     category: "WEB DEVELOPMENT — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In JavaScript, what is the difference between `==` and `===`?",
-    options: ["They are identical", "`==` checks value only (with coercion); `===` checks value AND type", "`===` is faster to execute", "`==` is only for numbers; `===` is for strings"],
+    question: "⚠️ BOSS FIGHT ⚠️ Di JavaScript, apa perbedaan utama antara operator `==` dan `===`?",
+    options: ["Keduanya berfungsi sama persis", "`==` hanya memeriksa kecocokan nilai (dengan konversi tipe data otomatis); `===` memeriksa nilai DAN tipe datanya sekaligus", "`===` memiliki performa eksekusi yang lebih cepat", "`==` hanya bisa digunakan untuk angka; `===` khusus untuk teks/string"],
     answer: 1,
     bossName: "DOM.GHOST"
   },
@@ -590,71 +590,71 @@ const QUESTION_BANK = [
   {
     level: 9, id: 81, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What does 'SaaS' stand for?",
+    question: "Apa kepanjangan dari 'SaaS'?",
     options: ["Software as a Service", "System as a Server", "Storage and a Service", "Secure Application Suite"],
     answer: 0
   },
   {
     level: 9, id: 82, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "Which of these is a major cloud service provider?",
+    question: "Mana di antara pilihan berikut yang merupakan penyedia layanan cloud (cloud provider) besar?",
     options: ["Oracle Linux", "Ubuntu Server", "AWS (Amazon Web Services)", "VMware Fusion"],
     answer: 2
   },
   {
     level: 9, id: 83, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What is 'containerization' in cloud computing?",
-    options: ["Shipping servers in physical containers", "Packaging an app and its dependencies into isolated, portable units", "Encrypting cloud data at rest", "Splitting a database across multiple servers"],
+    question: "Apa yang dimaksud dengan 'containerization' dalam cloud computing?",
+    options: ["Mengirim server fisik menggunakan kontainer pengiriman logam", "Mengemas aplikasi beserta seluruh dependensinya ke dalam unit mandiri yang terisolasi dan portabel", "Mengenkripsi seluruh data cloud yang sedang tidak aktif", "Membagi satu database ke beberapa server fisik yang berbeda"],
     answer: 1
   },
   {
     level: 9, id: 84, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What is 'Kubernetes' used for?",
-    options: ["Writing backend API code", "Orchestrating and managing containerized applications at scale", "Designing database schemas", "Building frontend interfaces"],
+    question: "Untuk apa teknologi 'Kubernetes' digunakan?",
+    options: ["Menulis kode program untuk backend API", "Mengatur, mengorkestrasi, dan mengelola aplikasi berbasis kontainer dalam skala besar", "Merancang skema visual untuk database", "Membangun tampilan antarmuka (frontend) pengguna"],
     answer: 1
   },
   {
     level: 9, id: 85, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What does 'IaaS' provide to the user?",
-    options: ["Only the application layer", "Virtualized computing infrastructure over the internet", "Pre-built software as subscriptions", "Managed platforms for app deployment"],
+    question: "Layanan apa yang disediakan oleh model 'IaaS' kepada penggunanya?",
+    options: ["Hanya menyediakan lapisan aplikasi siap pakai saja", "Infrastruktur komputasi virtual yang dapat diakses melalui internet", "Perangkat lunak siap pakai dengan sistem langganan bulanan", "Platform siap pakai yang dikelola penuh untuk deployment aplikasi"],
     answer: 1
   },
   {
     level: 9, id: 86, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What is 'serverless computing'?",
-    options: ["Running code without any internet connection", "A model where the cloud provider manages servers; developers deploy functions only", "Computers with no physical hard drives", "A form of peer-to-peer computing"],
+    question: "Apa yang dimaksud dengan konsep 'serverless computing'?",
+    options: ["Menjalankan kode program tanpa membutuhkan koneksi internet sama sekali", "Model di mana penyedia cloud mengelola server penuh; developer hanya perlu mengunggah fungsi kode mereka saja", "Komputer server yang dirancang tanpa menggunakan hard drive fisik", "Sebuah bentuk model komputasi peer-to-peer"],
     answer: 1
   },
   {
     level: 9, id: 87, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What is the primary benefit of cloud 'auto-scaling'?",
-    options: ["Reducing cloud provider costs only", "Automatically adjusting resources up or down based on demand", "Eliminating the need for software updates", "Making all services free during low-traffic periods"],
+    question: "Apa keuntungan utama dari fitur 'auto-scaling' di cloud?",
+    options: ["Hanya bertujuan untuk memotong biaya tagihan penyedia cloud", "Menyesuaikan kapasitas sumber daya secara otomatis naik atau turun sesuai dengan tingkat permintaan trafik", "Menghilangkan kebutuhan untuk melakukan pembaruan (update) perangkat lunak", "Membuat semua layanan cloud menjadi gratis saat sepi trafik"],
     answer: 1
   },
   {
     level: 9, id: 88, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "What does 'CDN' stand for?",
+    question: "Apa kepanjangan dari 'CDN'?",
     options: ["Cloud Data Node", "Content Delivery Network", "Central Domain Name", "Compressed Data Network"],
     answer: 1
   },
   {
     level: 9, id: 89, isBoss: false,
     category: "CLOUD COMPUTING",
-    question: "Which company created Docker, the popular containerization platform?",
+    question: "Perusahaan mana yang menciptakan Docker, platform kontainerisasi yang sangat populer?",
     options: ["Google", "Microsoft", "Docker Inc.", "Amazon"],
     answer: 2
   },
   {
     level: 9, id: 90, isBoss: true,
     category: "CLOUD COMPUTING — BOSS",
-    question: "⚠️ BOSS FIGHT ⚠️ In cloud architecture, what is the key difference between 'horizontal scaling' and 'vertical scaling'?",
-    options: ["Horizontal = add more powerful hardware; Vertical = add more servers", "Horizontal = add more server instances; Vertical = upgrade existing server resources", "They are the same concept", "Horizontal is only for databases; Vertical is for web servers"],
+    question: "⚠️ BOSS FIGHT ⚠️ Dalam arsitektur cloud, apa perbedaan mendasar antara 'horizontal scaling' dan 'vertical scaling'?",
+    options: ["Horizontal = meningkatkan kekuatan spesifikasi hardware; Vertical = menambah jumlah unit server", "Horizontal = menambah jumlah instance/unit server baru; Vertical = meningkatkan spesifikasi hardware server yang sudah ada", "Keduanya merupakan istilah untuk konsep yang sama", "Horizontal khusus untuk server database; Vertical khusus untuk web server"],
     answer: 1,
     bossName: "CLOUD.TITAN"
   },
@@ -663,86 +663,81 @@ const QUESTION_BANK = [
   {
     level: 10, id: 91, isBoss: false,
     category: "TECH HISTORY",
-    question: "Who is widely credited as the inventor of the World Wide Web?",
+    question: "Siapa yang diakui secara luas sebagai penemu World Wide Web (WWW)?",
     options: ["Bill Gates", "Linus Torvalds", "Tim Berners-Lee", "Vint Cerf"],
     answer: 2
   },
   {
     level: 10, id: 92, isBoss: false,
     category: "ADVANCED CONCEPTS",
-    question: "What is 'blockchain' technology fundamentally?",
-    options: ["A centralized database managed by one company", "A distributed, immutable ledger of chained transaction records", "A type of encryption algorithm", "A new programming language"],
+    question: "Secara mendasar, apa yang dimaksud dengan teknologi 'blockchain'?",
+    options: ["Database terpusat yang dikelola secara penuh oleh satu perusahaan tunggal", "Buku besar transaksi digital yang terdistribusi, berantai, dan datanya tidak dapat diubah (immutable)", "Sebuah jenis algoritma baru untuk enkripsi file", "Sebuah bahasa pemrograman tingkat tinggi yang baru"],
     answer: 1
   },
   {
     level: 10, id: 93, isBoss: false,
     category: "TECH HISTORY",
-    question: "The first commercially successful web browser was called:",
+    question: "Browser web komersial pertama yang sukses di pasaran bernama:",
     options: ["Internet Explorer", "Netscape Navigator", "Opera", "Mosaic"],
     answer: 1
   },
   {
     level: 10, id: 94, isBoss: false,
     category: "ADVANCED CONCEPTS",
-    question: "What is 'quantum computing' advantage over classical computing?",
-    options: ["It runs on lower electricity", "It uses qubits that can represent superpositions, solving certain problems exponentially faster", "It is immune to all hacking", "It requires no programming"],
+    question: "Apa keunggulan utama komputasi kuantum (quantum computing) dibandingkan dengan komputer klasik?",
+    options: ["Membutuhkan konsumsi daya listrik yang jauh lebih rendah", "Menggunakan qubit yang dapat berada dalam kondisi superposisi, sehingga mampu memecahkan masalah tertentu jauh lebih cepat", "Sistemnya benar-benar kebal terhadap segala jenis peretasan", "Sistem operasinya tidak memerlukan proses pemrograman lagi"],
     answer: 1
   },
   {
     level: 10, id: 95, isBoss: false,
     category: "TECH HISTORY",
-    question: "Linux was first created by:",
+    question: "Sistem operasi Linux pertama kali diciptakan oleh:",
     options: ["Richard Stallman", "Dennis Ritchie", "Linus Torvalds", "Ken Thompson"],
     answer: 2
   },
   {
     level: 10, id: 96, isBoss: false,
     category: "ADVANCED CONCEPTS",
-    question: "What is 'Edge Computing'?",
-    options: ["Coding at the edge of a code file", "Processing data near the source rather than in a central cloud", "Using only the outer CPUs in a cluster", "A Microsoft Azure-exclusive feature"],
+    question: "Apa yang dimaksud dengan 'Edge Computing'?",
+    options: ["Menulis kode program tepat di bagian akhir dari sebuah file kode", "Memproses data langsung di dekat sumber data tersebut berada, bukan di pusat server cloud", "Hanya memanfaatkan inti CPU bagian luar dalam sebuah sistem cluster", "Sebuah fitur eksklusif yang hanya tersedia di Microsoft Azure"],
     answer: 1
   },
   {
     level: 10, id: 97, isBoss: false,
     category: "TECH HISTORY",
-    question: "The programming language C was created by:",
+    question: "Bahasa pemrograman C diciptakan oleh:",
     options: ["Bjarne Stroustrup", "Dennis Ritchie", "James Gosling", "Guido van Rossum"],
     answer: 1
   },
   {
     level: 10, id: 98, isBoss: false,
     category: "ADVANCED CONCEPTS",
-    question: "What is 'DevOps'?",
-    options: ["A new programming framework", "A culture combining development and operations for faster software delivery", "A database management system", "An AI development platform"],
+    question: "Apa yang dimaksud dengan istilah 'DevOps'?",
+    options: ["Sebuah framework pemrograman backend baru", "Budaya kerja yang menggabungkan tim pengembangan (development) dan operasi (operations) untuk mempercepat pengiriman software", "Sebuah sistem manajemen database jenis baru", "Sebuah platform khusus untuk pengembangan AI"],
     answer: 1
   },
   {
     level: 10, id: 99, isBoss: false,
     category: "TECH HISTORY",
-    question: "The first computer 'bug' was literally:",
-    options: ["A software logic error typed by a programmer", "A moth found inside the Harvard Mark II computer", "A virus created by hackers", "A memory overflow error"],
+    question: "Sejarah istilah 'bug' (serangga) pertama pada komputer awalnya terjadi karena:",
+    options: ["Kesalahan logika kode program yang tidak sengaja diketik oleh programmer", "Ditemukannya seekor ngengat asli yang terjebak di dalam komputer Harvard Mark II", "Serangan virus digital pertama yang dibuat oleh peretas", "Kondisi kelebihan muatan memori (memory overflow) pada sistem"],
     answer: 1
   },
   {
     level: 10, id: 100, isBoss: true,
     category: "FINAL BOSS",
-    question: "⚠️ FINAL BOSS FIGHT ⚠️ In the context of computing, what is 'Moore's Law'?",
+    question: "⚠️ FINAL BOSS FIGHT ⚠️ Dalam dunia komputasi, apa yang dimaksud dengan 'Hukum Moore' (Moore's Law)?",
     options: [
-      "Internet bandwidth doubles every 18 months",
-      "The number of transistors on a chip doubles roughly every 2 years, driving exponential performance gains",
-      "Software complexity doubles every year",
-      "Hard drive storage capacity halves in price every decade"
+      "Kapasitas bandwidth internet akan berlipat ganda setiap 18 bulan",
+      "Jumlah transistor di dalam sebuah chip akan berlipat ganda kira-kira setiap 2 tahun, memicu peningkatan performa secara eksponensial",
+      "Kompleksitas sebuah perangkat lunak akan berlipat ganda setiap tahun",
+      "Harga kapasitas penyimpanan hard drive akan berkurang setengahnya setiap dekade"
     ],
     answer: 1,
     bossName: "SYSTEM.FINAL"
   }
 ];
 
-// ─── BUFF DEFINITIONS ───────────────────────────────────────
-/**
- * Gacha buff pool. Each buff has an id, display info, and
- * a type key used by the state machine to apply effects.
- */
 const BUFFS = [
   {
     id: 'shield',
@@ -776,19 +771,19 @@ const BUFFS = [
 
 
 let gameState = {
-  currentLevel: 1,           // 1-10
-  currentQuestionIndex: 0,   // 0-9 (index within the level's 10 questions)
-  score: 0,                  // cumulative total score
-  levelScore: 0,             // score earned this level only
-  lives: 3,                  // current lives
-  currentBuff: null,         // active buff object or null
-  buffUsed: false,           // track if 50:50 buff was used this question
-  shieldActive: false,       // track if shield blocked once
-  completedLevels: new Set(),// which levels have been beaten
-  pendingBuff: null,         // buff to apply for NEXT level (from gacha)
+  currentLevel: 1,           
+  currentQuestionIndex: 0,   
+  score: 0,                  
+  levelScore: 0,             
+  lives: 3,                  
+  currentBuff: null,         
+  buffUsed: false,           
+  shieldActive: false,       
+  completedLevels: new Set(),
+  pendingBuff: null,         
 };
 
-// ─── SCREEN MANAGER ─────────────────────────────────────────
+
 const screens = {};
 const SCREEN_IDS = ['menu','howto','levels','game','gacha','gameover','victory'];
 
@@ -803,13 +798,13 @@ function showScreen(targetId) {
   SCREEN_IDS.forEach(id => {
     screens[id].classList.remove('active');
   });
-  // Small timeout lets CSS transition play nicely
+  
   requestAnimationFrame(() => {
     screens[targetId].classList.add('active');
   });
 }
 
-// ─── LEVEL SELECTOR ─────────────────────────────────────────
+
 function renderLevelGrid() {
   const grid = document.getElementById('levels-grid');
   grid.innerHTML = '';
@@ -844,10 +839,7 @@ function renderLevelGrid() {
   }
 }
 
-// ─── GAME INITIALIZATION ─────────────────────────────────────
-/**
- * Resets state for a fresh game from level 1.
- */
+
 function initGame() {
   gameState.score = 0;
   gameState.completedLevels = new Set();
@@ -858,10 +850,7 @@ function initGame() {
   showScreen('levels');
 }
 
-/**
- * Starts (or restarts) a specific level.
- * @param {number} level
- */
+
 function startLevel(level) {
   gameState.currentLevel = level;
   gameState.currentQuestionIndex = 0;
@@ -869,7 +858,7 @@ function startLevel(level) {
   gameState.buffUsed = false;
   gameState.shieldActive = false;
 
-  // Apply pending buff from gacha (received after previous level)
+  
   if (gameState.pendingBuff) {
     gameState.currentBuff = gameState.pendingBuff;
     gameState.pendingBuff = null;
@@ -877,7 +866,7 @@ function startLevel(level) {
     gameState.currentBuff = null;
   }
 
-  // Set lives based on buff
+  
   if (gameState.currentBuff && gameState.currentBuff.id === 'extra_life') {
     gameState.lives = 4;
   } else {
@@ -888,11 +877,7 @@ function startLevel(level) {
   loadQuestion();
 }
 
-// ─── QUESTION LOADER ─────────────────────────────────────────
-/**
- * Renders the current question onto the screen.
- * Handles boss fight visuals when it's question 10.
- */
+
 function loadQuestion() {
   const levelQuestions = QUESTION_BANK.filter(q => q.level === gameState.currentLevel);
   const q = levelQuestions[gameState.currentQuestionIndex];
@@ -900,15 +885,15 @@ function loadQuestion() {
   const card = document.getElementById('question-card');
   const bossArena = document.getElementById('boss-arena');
 
-  // Update HUD
+  
   updateHUD();
 
-  // Progress bar
+  
   const pct = ((gameState.currentQuestionIndex + 1) / 10) * 100;
   document.getElementById('progress-bar').style.width = `${pct}%`;
   document.getElementById('hud-qnum').textContent = gameState.currentQuestionIndex + 1;
 
-  // Boss fight handling
+  
   if (q.isBoss) {
     triggerBossWarning(q.bossName || 'BOSS.EXE');
     bossArena.classList.remove('hidden');
@@ -920,26 +905,23 @@ function loadQuestion() {
     bossArena.classList.add('hidden');
   }
 
-  // Category tag
+  
   document.getElementById('question-category').textContent = q.category;
   document.getElementById('question-tag').textContent = `Q${gameState.currentQuestionIndex + 1}`;
 
-  // Question text
+  
   const qText = document.getElementById('question-text');
   qText.textContent = q.question;
   qText.className = 'question-text' + (q.isBoss ? ' boss-question' : '');
 
-  // Buff banner
+  
   renderBuffBanner();
 
-  // Render options
+  
   renderOptions(q);
 }
 
-/**
- * Renders option buttons for the current question.
- * @param {object} q - question object
- */
+
 function renderOptions(q) {
   const grid = document.getElementById('options-grid');
   grid.innerHTML = '';
@@ -954,7 +936,7 @@ function renderOptions(q) {
     grid.appendChild(btn);
   });
 
-  // If 50:50 buff is active and not yet used, apply it automatically once
+  
   if (
     gameState.currentBuff &&
     gameState.currentBuff.id === 'fifty_fifty' &&
@@ -965,15 +947,9 @@ function renderOptions(q) {
   }
 }
 
-// ─── ANSWER CHECKING ─────────────────────────────────────────
-/**
- * Core answer evaluation logic.
- * Handles correct/wrong flows, boss HP, floating points, and state mutations.
- * @param {number} selectedIdx - which option was clicked
- * @param {object} q - current question
- */
+
 function checkAnswer(selectedIdx, q) {
-  // Disable all options to prevent double-clicks
+  
   const buttons = document.querySelectorAll('.option-btn');
   buttons.forEach(b => b.disabled = true);
 
@@ -981,21 +957,21 @@ function checkAnswer(selectedIdx, q) {
   const card = document.getElementById('question-card');
 
   if (isCorrect) {
-    // Correct answer visual feedback
+    
     buttons[selectedIdx].classList.add('correct');
     card.classList.add('glow-correct');
     setTimeout(() => card.classList.remove('glow-correct'), 500);
 
-    // Points (double if buff active)
+    
     const pts = (gameState.currentBuff && gameState.currentBuff.id === 'double_points') ? 200 : 100;
     gameState.score += pts;
     gameState.levelScore += pts;
 
-    // Floating score pop
+    
     spawnFloatingPoints(`+${pts}`);
     animateScorePop();
 
-    // Boss: deplete HP bar dramatically
+    
     if (q.isBoss) {
       document.getElementById('boss-hp-bar').style.width = '0%';
       document.getElementById('boss-hp-text').textContent = '0%';
@@ -1005,23 +981,23 @@ function checkAnswer(selectedIdx, q) {
     }
 
   } else {
-    // Wrong answer visual feedback
+    
     buttons[selectedIdx].classList.add('wrong');
-    // Reveal correct answer
+    
     buttons[q.answer].classList.add('correct');
 
-    // Check shield buff
+    
     if (gameState.currentBuff && gameState.currentBuff.id === 'shield' && !gameState.shieldActive) {
       gameState.shieldActive = true;
       showShieldBlock();
     } else {
-      // Lose a life
+      
       gameState.lives--;
       card.classList.add('shake');
       setTimeout(() => card.classList.remove('shake'), 500);
       updateHUD();
 
-      // Boss: attack animation
+    
       if (q.isBoss) {
         document.getElementById('boss-sprite').style.animation = 'bossAttack 0.4s ease';
       }
@@ -1032,7 +1008,7 @@ function checkAnswer(selectedIdx, q) {
       }
     }
 
-    // On a wrong boss answer, player survives but stays on boss question
+    
     if (q.isBoss) {
       setTimeout(() => retryBossQuestion(q), 900);
     } else {
@@ -1041,10 +1017,6 @@ function checkAnswer(selectedIdx, q) {
   }
 }
 
-/**
- * After a wrong boss answer (lives remain), re-enable buttons to try again.
- * @param {object} q
- */
 function retryBossQuestion(q) {
   const buttons = document.querySelectorAll('.option-btn');
   buttons.forEach(b => {
@@ -1053,25 +1025,17 @@ function retryBossQuestion(q) {
   });
 }
 
-/**
- * Moves to next question or triggers level complete.
- */
 function advanceOrComplete() {
   gameState.currentQuestionIndex++;
 
   if (gameState.currentQuestionIndex >= 10) {
-    // Level complete!
+    
     triggerLevelComplete();
   } else {
     loadQuestion();
   }
 }
 
-// ─── BOSS WARNING ───────────────────────────────────────────
-/**
- * Flashes a full-screen boss warning overlay.
- * @param {string} bossName
- */
 function triggerBossWarning(bossName) {
   const overlay = document.getElementById('boss-warning');
   const txt = overlay.querySelector('.boss-warning-text');
@@ -1080,22 +1044,18 @@ function triggerBossWarning(bossName) {
   setTimeout(() => overlay.classList.add('hidden'), 1800);
 }
 
-// ─── GAME OVER ───────────────────────────────────────────────
+
 function triggerGameOver() {
   document.getElementById('go-level').textContent = gameState.currentLevel;
   document.getElementById('go-score').textContent = gameState.score;
   showScreen('gameover');
 }
 
-// ─── LEVEL COMPLETE / GACHA ──────────────────────────────────
-/**
- * Called when all 10 questions (including boss) are answered correctly.
- * Marks level as completed and shows the gacha screen.
- */
+
 function triggerLevelComplete() {
   gameState.completedLevels.add(gameState.currentLevel);
 
-  // If level 10 is complete, go to victory
+  
   if (gameState.currentLevel === 10) {
     spawnConfetti();
     document.getElementById('victory-score').textContent = gameState.score;
@@ -1103,10 +1063,10 @@ function triggerLevelComplete() {
     return;
   }
 
-  // Show gacha
+  
   document.getElementById('gacha-level-score').textContent = gameState.levelScore;
 
-  // Reset capsule state
+  
   const capsule = document.getElementById('gacha-capsule');
   const result  = document.getElementById('gacha-result');
   const hint    = capsule.parentElement.querySelector('.gacha-hint');
@@ -1119,21 +1079,14 @@ function triggerLevelComplete() {
   showScreen('gacha');
 }
 
-// ─── GACHA MECHANIC ─────────────────────────────────────────
-/**
- * Called when the player clicks the gacha capsule.
- * Randomly selects a buff, displays it, and stores it in pendingBuff.
- *
- * The gacha uses uniform probability (25% each) — easily tweakable
- * by adjusting the BUFFS array weights.
- */
+
 function openGachaCapsule() {
   const randomBuff = BUFFS[Math.floor(Math.random() * BUFFS.length)];
 
-  // Store for application at next level start
+  
   gameState.pendingBuff = randomBuff;
 
-  // Animate capsule explosion
+  
   const capsule = document.getElementById('gacha-capsule');
   const hint    = capsule.parentElement.querySelector('.gacha-hint');
   capsule.style.animation = 'none';
@@ -1142,7 +1095,7 @@ function openGachaCapsule() {
   capsule.style.transition = 'all 0.3s ease';
   hint.classList.add('hidden');
 
-  // Show result
+  
   setTimeout(() => {
     capsule.style.display = 'none';
 
@@ -1155,32 +1108,19 @@ function openGachaCapsule() {
   }, 350);
 }
 
-/**
- * Applies buff effects at the start of the relevant question.
- * This function is a dispatcher — actual effects are implemented inline.
- *
- * buff.id === 'shield'        → shieldActive flag checked in checkAnswer()
- * buff.id === 'double_points' → pts multiplier applied in checkAnswer()
- * buff.id === 'extra_life'    → lives set to 4 in startLevel()
- * buff.id === 'fifty_fifty'   → applyFiftyFifty() called in renderOptions()
- */
+
 function applyBuff() {
-  // All buff application is handled in-context above.
-  // This function serves as documentation and future hook point.
+  
 }
 
-/**
- * Eliminates 2 wrong option buttons for the 50:50 buff.
- * @param {object} q - question object
- * @param {HTMLElement} grid - options container
- */
+
 function applyFiftyFifty(q, grid) {
   const buttons = Array.from(grid.querySelectorAll('.option-btn'));
   const wrongIndices = buttons
     .map((_, i) => i)
     .filter(i => i !== q.answer);
 
-  // Pick 2 random wrong options to eliminate
+  
   const toEliminate = wrongIndices
     .sort(() => Math.random() - 0.5)
     .slice(0, 2);
@@ -1191,18 +1131,17 @@ function applyFiftyFifty(q, grid) {
   });
 }
 
-// ─── HUD UPDATES ────────────────────────────────────────────
 function updateHUD() {
   document.getElementById('hud-level').textContent = `LVL ${gameState.currentLevel}`;
   document.getElementById('hud-score').textContent = gameState.score;
   document.getElementById('header-score').textContent = gameState.score;
 
-  // Lives (hearts)
+  
   const hearts = '❤️'.repeat(Math.max(0, gameState.lives));
   const empties = '🖤'.repeat(Math.max(0, 4 - gameState.lives));
   document.getElementById('hud-lives').textContent = hearts + empties;
 
-  // Buff slot icon
+  
   const buffSlot = document.getElementById('buff-slot');
   if (gameState.currentBuff) {
     buffSlot.textContent = gameState.currentBuff.icon;
@@ -1216,9 +1155,7 @@ function updateHeaderScore() {
   document.getElementById('header-score').textContent = gameState.score;
 }
 
-/**
- * Shows or hides the active buff banner at the bottom of game screen.
- */
+
 function renderBuffBanner() {
   const banner = document.getElementById('buff-banner');
   if (gameState.currentBuff) {
@@ -1229,11 +1166,7 @@ function renderBuffBanner() {
   }
 }
 
-// ─── VISUAL EFFECTS ─────────────────────────────────────────
-/**
- * Spawns a floating "+pts" animation on the question card.
- * @param {string} text
- */
+
 function spawnFloatingPoints(text) {
   const card = document.getElementById('question-card');
   const el = document.createElement('div');
@@ -1243,9 +1176,7 @@ function spawnFloatingPoints(text) {
   setTimeout(() => el.remove(), 1200);
 }
 
-/**
- * Pops the score number for emphasis.
- */
+
 function animateScorePop() {
   const el = document.getElementById('hud-score');
   el.textContent = gameState.score;
@@ -1254,13 +1185,11 @@ function animateScorePop() {
   el.classList.add('pop');
 }
 
-/**
- * Brief shield-blocked visual notification.
- */
+
 function showShieldBlock() {
   const banner = document.getElementById('buff-banner');
   const original = banner.textContent;
-  banner.textContent = '🛡️ SHIELD ACTIVATED — Wrong answer blocked!';
+  banner.textContent = '🛡️ PERISAI AKTIF — Pertanyaan salah Diblokir!';
   banner.style.color = '#00F5FF';
   banner.classList.remove('hidden');
   setTimeout(() => {
@@ -1270,9 +1199,7 @@ function showShieldBlock() {
   }, 1800);
 }
 
-/**
- * Spawns confetti particles on victory.
- */
+
 function spawnConfetti() {
   const colors = ['#00F5FF','#BF5FFF','#00FF94','#FFD60A','#FF2D55'];
   for (let i = 0; i < 60; i++) {
@@ -1293,7 +1220,7 @@ function spawnConfetti() {
   }
 }
 
-// ─── BEST SCORE (localStorage) ──────────────────────────────
+
 function saveBestScore() {
   const best = parseInt(localStorage.getItem('techbreach_best') || '0');
   if (gameState.score > best) {
@@ -1309,9 +1236,9 @@ function renderBestScore() {
   }
 }
 
-// ─── EVENT BINDINGS ─────────────────────────────────────────
+
 function bindEvents() {
-  // Main Menu
+  
   document.getElementById('btn-start-game').addEventListener('click', () => {
     initGame();
   });
@@ -1319,19 +1246,19 @@ function bindEvents() {
     showScreen('howto');
   });
 
-  // How To Play
+  
   document.getElementById('btn-back-from-howto').addEventListener('click', () => {
     showScreen('menu');
   });
 
-  // Level Selector
+ 
   document.getElementById('btn-back-to-menu').addEventListener('click', () => {
     saveBestScore();
     renderBestScore();
     showScreen('menu');
   });
 
-  // Gacha
+  
   document.getElementById('gacha-capsule').addEventListener('click', openGachaCapsule);
   document.getElementById('btn-next-level').addEventListener('click', () => {
     renderLevelGrid();
@@ -1339,9 +1266,9 @@ function bindEvents() {
     showScreen('levels');
   });
 
-  // Game Over
+  
   document.getElementById('btn-retry-level').addEventListener('click', () => {
-    // Retry same level, keeping total score but resetting life/buff for this level
+    
     startLevel(gameState.currentLevel);
   });
   document.getElementById('btn-back-menu-go').addEventListener('click', () => {
@@ -1350,7 +1277,7 @@ function bindEvents() {
     showScreen('menu');
   });
 
-  // Victory
+  
   document.getElementById('btn-play-again').addEventListener('click', () => {
     gameState.score = 0;
     gameState.completedLevels = new Set();
@@ -1362,10 +1289,7 @@ function bindEvents() {
   });
 }
 
-// ─── BOOT ───────────────────────────────────────────────────
-/**
- * Entry point. Initializes screens, binds events, shows main menu.
- */
+
 function boot() {
   initScreens();
   bindEvents();
