@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuis Teknologi — Kuis Seputar Teknologi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SCREEN: MAIN MENU
+  ═══════════════════════════════════════════════════════════ -->
+  <div id="screen-menu" class="screen active">
+    <div class="menu-bg-grid"></div>
+    <div class="menu-content">
+      <div class="logo-wrapper">
+        <div class="logo-glitch" data-text="TECHBREACH">KUIS TEKNOLOGI</div>
+        <p class="logo-sub">KUIS SEPUTAR TEKNOLOGI</p>
+      </div>
+      <div class="menu-stats-bar">
+        <div class="stat-chip">
+          <span class="stat-label">LEVEL</span>
+          <span class="stat-val cyan">10</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">PERTANYAAN</span>
+          <span class="stat-val purple">100</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-label">PERTEMPURAN BOSS</span>
+          <span class="stat-val green">10</span>
+        </div>
+      </div>
+      <div class="menu-buttons">
+        <button class="btn-primary" id="btn-start-game">
+          <span class="btn-icon">⚡</span> MULAI PERMAINAN
+        </button>
+        <button class="btn-secondary" id="btn-how-to">
+          <span class="btn-icon">?</span> CARA BERMAIN
+        </button>
+      </div>
+      <div class="best-score-display" id="best-score-display"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       SCREEN: HOW TO PLAY
+  ═══════════════════════════════════════════════════════════ -->
+  <div id="screen-howto" class="screen">
+    <div class="howto-card">
+      <h2 class="howto-title">Bagaimana Cara Bermain</h2>
+      <div class="howto-grid">
+        <div class="howto-item">
+          <span class="howto-icon">❤️</span>
+          <div>
+            <strong>3 Nyawa</strong>
+            <p>kamu mulai tiap level dengan 3 nyawa. jawaban salah hilang 1 nyawa</p>
+          </div>
+        </div>
+        <div class="howto-item">
+          <span class="howto-icon">💯</span>
+          <div>
+            <strong>+100 Poin</strong>
+            <p>tiap jawaban benar dapat 100 point (atau 200 dengan buff poin)</p>
+          </div>
+        </div>
+        <div class="howto-item">
+          <span class="howto-icon">⚠️</span>
+          <div>
+            <strong>Boss</strong>
+            <p>akhir dari pertanyaan tiap level diisi oleh boss dengan pertanyaan yang sulit</p>
+          </div>
+        </div>
+        <div class="howto-item">
+          <span class="howto-icon">🎰</span>
+          <div>
+            <strong>Gacha Buffs</strong>
+            <p>selesaikan tiap level agar dapat gacha buff: perisai, poin kelipatan, bonus nyawa, 50:50 jawaban</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn-secondary" id="btn-back-from-howto">← Kembali</button>
+    </div>
+  </div>
+
+  
+  <div id="screen-levels" class="screen">
+    <div class="levels-header">
+      <button class="btn-ghost" id="btn-back-to-menu">← MENU</button>
+      <h2 class="levels-title">PILIH LEVEL</h2>
+      <div class="score-display">POIN: <span id="header-score">0</span></div>
+    </div>
+    <div class="levels-grid" id="levels-grid">
+    </div>
+  </div>
+
+  
+  <div id="screen-game" class="screen">
+
+    
+    <div id="boss-warning" class="boss-warning hidden">
+      <div class="boss-warning-text">⚠ BOSS DATANG ⚠</div>
+    </div>
+
+    <div class="game-hud">
+      <div class="hud-left">
+        <span class="hud-level-badge" id="hud-level">LVL 1</span>
+        <div class="hud-lives" id="hud-lives">❤️❤️❤️</div>
+      </div>
+      <div class="hud-center">
+        <div class="hud-score-label">POIN</div>
+        <div class="hud-score" id="hud-score">0</div>
+      </div>
+      <div class="hud-right">
+        <div class="hud-progress-label">P <span id="hud-qnum">1</span>/10</div>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="progress-bar"></div>
+        </div>
+        <div class="buff-slot" id="buff-slot" title="Active Buff"></div>
+      </div>
+    </div>
+
+    
+    <div id="boss-arena" class="boss-arena hidden">
+      <div class="boss-sprite-wrapper">
+        <div class="boss-sprite" id="boss-sprite">
+          <div class="boss-eye left"></div>
+          <div class="boss-eye right"></div>
+          <div class="boss-mouth"></div>
+          <div class="boss-antenna"></div>
+        </div>
+        <div class="boss-name" id="boss-name">FINAL.EXE</div>
+      </div>
+      <div class="boss-hp-container">
+        <div class="boss-hp-label">BOSS HP</div>
+        <div class="boss-hp-bar-track">
+          <div class="boss-hp-bar-fill" id="boss-hp-bar"></div>
+          <div class="boss-hp-text" id="boss-hp-text">100%</div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="question-card" id="question-card">
+      <div class="question-category" id="question-category">PROGRAMMING</div>
+      <div class="question-number-tag" id="question-tag">P1</div>
+      <p class="question-text" id="question-text">Memuat Pertanyaan...</p>
+      <div class="options-grid" id="options-grid">
+      </div>
+    </div>
+
+    
+    <div class="buff-banner hidden" id="buff-banner"></div>
+
+  </div>
+
+  
+  <div id="screen-gacha" class="screen">
+    <div class="gacha-container">
+      <div class="level-clear-badge">LEVEL SELESAI!</div>
+      <div class="gacha-score-info">
+        Level Poin: <span id="gacha-level-score" class="cyan">0</span> pts
+      </div>
+      <div class="gacha-capsule-wrapper">
+        <div class="gacha-capsule" id="gacha-capsule">
+          <div class="capsule-top"></div>
+          <div class="capsule-bottom">
+            <span class="capsule-question-mark">?</span>
+          </div>
+        </div>
+        <p class="gacha-hint">Klik Disini Untuk Buka</p>
+      </div>
+      <div class="gacha-result hidden" id="gacha-result">
+        <div class="gacha-buff-icon" id="gacha-buff-icon">🛡️</div>
+        <div class="gacha-buff-name" id="gacha-buff-name">PERISAI</div>
+        <div class="gacha-buff-desc" id="gacha-buff-desc">Kebal Terhadap Jawaban Salah</div>
+        <button class="btn-primary" id="btn-next-level">LEVEL Berikutnya →</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="screen-gameover" class="screen">
+    <div class="gameover-card">
+      <div class="gameover-title-wrap">
+        <div class="gameover-skull">💀</div>
+        <h2 class="gameover-title">GAME OVER</h2>
+      </div>
+      <div class="gameover-stats">
+        <div class="gover-stat">
+          <span class="gover-label">LEVEL TERCAPAI</span>
+          <span class="gover-val cyan" id="go-level">1</span>
+        </div>
+        <div class="gover-stat">
+          <span class="gover-label">FINAL POIN</span>
+          <span class="gover-val purple" id="go-score">0</span>
+        </div>
+      </div>
+      <div class="gameover-buttons">
+        <button class="btn-danger" id="btn-retry-level">↺ ULANGI LEVEL</button>
+        <button class="btn-ghost" id="btn-back-menu-go">🏠 MENU UTAMA</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <div id="screen-victory" class="screen">
+    <div class="victory-card">
+      <div class="victory-stars">★★★</div>
+      <h2 class="victory-title">SYSTEM<br>TERCAPAI!</h2>
+      <p class="victory-sub">Kamu Menyelesaikan Semua Level.</p>
+      <div class="victory-final-score">
+        <span class="vfs-label">TOTAL POIN</span>
+        <span class="vfs-val" id="victory-score">0</span>
+      </div>
+      <button class="btn-primary" id="btn-play-again">⚡ MAIN LAGI</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
