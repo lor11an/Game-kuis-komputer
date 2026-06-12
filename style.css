@@ -875,7 +875,7 @@ body {
 }
 .gacha-score-info .cyan { color: var(--cyan); }
 
-/* Capsule */
+
 .gacha-capsule-wrapper { display: flex; flex-direction: column; align-items: center; gap: 14px; }
 
 .gacha-capsule {
@@ -974,9 +974,6 @@ body {
   max-width: 240px;
 }
 
-/* ═══════════════════════════════════════════════════════════
-   GAME OVER SCREEN
-═══════════════════════════════════════════════════════════ */
 .gameover-card {
   background: var(--card);
   border: 1px solid rgba(255,45,85,0.3);
@@ -1016,9 +1013,6 @@ body {
 
 .gameover-buttons { display: flex; flex-direction: column; gap: 12px; }
 
-/* ═══════════════════════════════════════════════════════════
-   VICTORY SCREEN
-═══════════════════════════════════════════════════════════ */
 .victory-card {
   text-align: center;
   display: flex;
@@ -1081,9 +1075,7 @@ body {
   text-shadow: 0 0 20px rgba(255,214,10,0.7);
 }
 
-/* ═══════════════════════════════════════════════════════════
-   UTILITY & RESPONSIVE
-═══════════════════════════════════════════════════════════ */
+
 .hidden { display: none !important; }
 .cyan   { color: var(--cyan); }
 .purple { color: var(--purple); }
@@ -1091,7 +1083,7 @@ body {
 
 .btn-icon { font-size: 1rem; }
 
-/* Confetti particles */
+
 .confetti {
   position: fixed;
   pointer-events: none;
